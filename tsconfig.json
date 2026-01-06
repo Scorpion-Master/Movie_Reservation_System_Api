@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    /* Estructura del proyecto */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Entorno */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["node"],
+    "lib": ["ES2022"],
+
+    /* Calidad de código */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+
+    /* Interoperabilidad */
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+
+    /* Alias */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+
+    /* Desarrollo */
+    "sourceMap": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}
+
